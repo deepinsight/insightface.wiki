@@ -8,6 +8,12 @@
 | ------- | ------     | --------- | --------- | ----------- | ------------- |
 |  Ours   | 99.77      | -----     | 98.27     | 98.28       | -TBD-         |
 
+[MobileFaceNet@BaiduDrive](https://pan.baidu.com/s/1If28BkHde4fiuweJrbicVA)
+
+| Method  | LFW(%)     | CFP-FF(%) | CFP-FP(%) | AgeDB-30(%) | MegaFace(%)   |
+| ------- | ------     | --------- | --------- | ----------- | ------------- |
+|  Ours   | 99.50      | -----     | 88.94     | 95.91       | -----         |
+
 [LResNet50E-IR@BaiduDrive](https://pan.baidu.com/s/1mj6X7MK), [@GoogleDrive](https://drive.google.com/open?id=1x0-EiYX9jMUKiq-n1Bd9OCK4fVB3a54v)
 Performance:
 
