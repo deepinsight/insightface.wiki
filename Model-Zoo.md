@@ -48,9 +48,9 @@ SSH model on [BaiduDrive](https://pan.baidu.com/s/1AoNAIq2pD1H58xuzoOIrIw) and [
 
 Evaluation on WIDERFACE:
 
-| Impelmentation     | Easy-Set | Medium-Set | Hard-Set |
-| ------------------ | -------- | ---------- | -------- |
-| MTCNN              | 0.851    | 0.820      | 0.607    |
-| Original Caffe SSH | 0.93123  | 0.92106    | **0.84582**  |
-| Our SSH Model      | **0.93394**  | **0.92187**    | 0.83682  |
+| Impelmentation     | Easy-Set | Medium-Set | Hard-Set | Speed    |
+| ------------------ | -------- | ---------- | -------- | -------- |
+| MTCNN              | 0.851    | 0.820      | 0.607    | CPU realtime |
+| Original Caffe SSH | 0.93123  | 0.92106    | **0.84582**  | GPU realtime |
+| Our SSH Model      | **0.93394**  | **0.92187**    | 0.83682  | GPU realtime |
 
