@@ -7,7 +7,7 @@ Performance:
 
 | Method  | LFW(%)     | CFP-FF(%) | CFP-FP(%) | AgeDB-30(%) | MegaFace(%)   |
 | ------- | ------     | --------- | --------- | ----------- | ------------- |
-|  Ours   | 99.77      | -----     | 98.27     | 98.28       | -TBD-         |
+|  Ours   | 99.77      | -----     | 98.27     | 98.28       | 98.47         |
 
 [MobileFaceNet@BaiduDrive](https://pan.baidu.com/s/1If28BkHde4fiuweJrbicVA)
 Performance:
