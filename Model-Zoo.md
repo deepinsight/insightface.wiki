@@ -44,7 +44,7 @@ Performance:
 
 ## 3. Face detection models.
 
-SSH modelv1 on [BaiduDrive](https://pan.baidu.com/s/1AoNAIq2pD1H58xuzoOIrIw) and [GoogleDrive](https://drive.google.com/open?id=1r7FjiAFTb1jbdU-iee-s5s8BMyeSewOj)
+SSH model_v1 on [BaiduDrive](https://pan.baidu.com/s/1AoNAIq2pD1H58xuzoOIrIw) and [GoogleDrive](https://drive.google.com/open?id=1r7FjiAFTb1jbdU-iee-s5s8BMyeSewOj)
 
 Evaluation on WIDERFACE:
 
@@ -52,5 +52,5 @@ Evaluation on WIDERFACE:
 | ------------------ | -------- | ---------- | -------- | -------- |
 | MTCNN              | 0.851    | 0.820      | 0.607    | CPU realtime |
 | Original Caffe SSH | 0.93123  | 0.92106    | **0.84582**  | GPU realtime |
-| Our SSH Modelv1      | **0.93394**  | **0.92187**    | 0.83682  | GPU realtime |
+| Our SSH Model_v1      | **0.93394**  | **0.92187**    | 0.83682  | GPU realtime |
 
