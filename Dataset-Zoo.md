@@ -1,4 +1,4 @@
-# Recognition Datasets
+# Face Recognition Datasets
 
 
 ## MS1M-refine-v2(Recommended)
