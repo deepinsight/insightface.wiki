@@ -2,7 +2,7 @@
 
 ## 1. InsightFace/ArcFace recognition models.
 
-[LResNet100E-IR|Emore@BaiduDrive](https://pan.baidu.com/s/1wuRTf2YIsKt76TxFufsRNA), Trained on insightv2/Emore dataset.
+[LResNet100E-IR|Emore@BaiduDrive](https://pan.baidu.com/s/1wuRTf2YIsKt76TxFufsRNA), Trained on MS1Mv2/Emore dataset.
 Performance:
 
 | Method  | LFW(%)     | CFP-FP(%) | AgeDB-30(%) | MegaFace(%)   |
