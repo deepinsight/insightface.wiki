@@ -4,6 +4,8 @@
 
 SSH model_v1 on [BaiduDrive](https://pan.baidu.com/s/1AoNAIq2pD1H58xuzoOIrIw) and [Dropbox](https://www.dropbox.com/s/ra203akvfnqtek8/ssh-model.zip?dl=0)
 
+SSH model_v2 on [BaiduDrive](https://pan.baidu.com/s/1wjgc227L-pPhdwunk948DA)
+
 Evaluation on WIDER FACE:
 
 | Impelmentation     | Easy-Set | Medium-Set | Hard-Set | Speed    |
