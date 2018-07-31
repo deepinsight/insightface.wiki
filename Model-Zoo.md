@@ -2,9 +2,7 @@
 
 ## 1. Face Detection models.
 
-SSH model_v1 on [BaiduDrive](https://pan.baidu.com/s/1AoNAIq2pD1H58xuzoOIrIw) and [Dropbox](https://www.dropbox.com/s/ra203akvfnqtek8/ssh-model.zip?dl=0)
-
-SSH model_v2 on [BaiduDrive](https://pan.baidu.com/s/1wjgc227L-pPhdwunk948DA)
+SSH model on [BaiduDrive](https://pan.baidu.com/s/1wjgc227L-pPhdwunk948DA) and [Dropbox](https://www.dropbox.com/s/06zmchmq4iwj6rt/ssh-model-final.zip?dl=0)
 
 Evaluation on WIDER FACE:
 
@@ -12,7 +10,7 @@ Evaluation on WIDER FACE:
 | ------------------ | -------- | ---------- | -------- | -------- |
 | MTCNN              | 0.851    | 0.820      | 0.607    | CPU realtime |
 | Original Caffe SSH | 0.93123  | 0.92106    | 0.84582  | GPU realtime |
-| Our SSH Model_v1      | 0.93394  | 0.92187    | 0.83682  | GPU realtime |
+[](Comment | Our SSH Model_v1      | 0.93394  | 0.92187    | 0.83682  | GPU realtime |)
 | Our SSH Model_v2      | 0.93489  | 0.92281    | 0.84525  | GPU realtime |
 
 ##  2. Face Alignment models.
