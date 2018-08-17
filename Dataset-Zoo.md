@@ -26,9 +26,19 @@
 
 [dropbox](https://www.dropbox.com/s/lfluom5ybqqln02/faces_CASIA_112x112.zip?dl=0)
 
+## Glint-All
+
+[baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
+
+## Glint-Asia
+
+[baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
+
 ## Reference
 [1] Yandong Guo, Lei Zhang, Yuxiao Hu, Xiaodong He, Jianfeng Gao. Ms-celeb-1m: A dataset and benchmark for large-scale face recognition. ECCV, 2016.
 
 [2] Qiong Cao, Li Shen, Weidi Xie, Omkar M. Parkhi, Andrew Zisserman. VGGFace2: A dataset for recognising faces across pose and age. FG, 2018.
 
 [3] Dong Yi, Zhen Lei, Shengcai Liao, Stan Z. Li. Learning Face Representation from Scratch. arXiv:1411.7923, 2014.
+
+[4] [http://trillionpairs.deepglint.com/](http://trillionpairs.deepglint.com/)
