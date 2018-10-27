@@ -26,13 +26,13 @@
 
 [dropbox](https://www.dropbox.com/s/lfluom5ybqqln02/faces_CASIA_112x112.zip?dl=0)
 
-## Glint-All
-
-[baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
-
-## Glint-Asia
+## Glint-(Asia)
 
 [baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
+
+## Glint-(Asia+MS1M)
+
+[baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
 
 ## Reference
 [1] Yandong Guo, Lei Zhang, Yuxiao Hu, Xiaodong He, Jianfeng Gao. Ms-celeb-1m: A dataset and benchmark for large-scale face recognition. ECCV, 2016.
