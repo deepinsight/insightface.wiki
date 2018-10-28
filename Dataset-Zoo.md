@@ -26,11 +26,11 @@
 
 [dropbox](https://www.dropbox.com/s/lfluom5ybqqln02/faces_CASIA_112x112.zip?dl=0)
 
-## Glint-(Asia)
+## Glint-Asia
 
 [baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
 
-## Glint-(All)
+## Glint-All
 
 [baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
 
