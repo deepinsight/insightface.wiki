@@ -35,6 +35,8 @@
 
 [baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
 
+[dropbox](https://www.dropbox.com/s/5cd1ppfqprjluaq/faces_glintasia.zip?dl=0)
+
 ## Reference
 [1] Dong Yi, Zhen Lei, Shengcai Liao, Stan Z. Li. Learning Face Representation from Scratch. arXiv:1411.7923, 2014.
 
