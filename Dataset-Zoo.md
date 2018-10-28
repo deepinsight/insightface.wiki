@@ -30,7 +30,7 @@
 
 [baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
 
-## Glint-(Asia+MS1M)
+## Glint-(All)
 
 [baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
 
