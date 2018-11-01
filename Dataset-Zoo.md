@@ -1,4 +1,4 @@
-# Web Face Recognition Training Datasets
+# Web Face Recognition Training Datasets (Updating)
 
 ### CASIA-Webface (10K ids/0.5M images) [1]
 
@@ -65,6 +65,8 @@
 ### IJB (IJB-B, IJB-C)
 
 ### TrillionPairs
+
+### NIST
 
 # Face Recognition Video Test Datasets
 
