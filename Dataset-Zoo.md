@@ -40,23 +40,27 @@
 
 [dropbox](https://www.dropbox.com/s/4x39o2x40rewl5l/faces_glint.zip?dl=0)
 
+## IMDB-Face (59K ids/1.7M images) [9]
+
+## Celeb500k (500K ids/50M images) [10]
+
 # Face Recognition Validation Datasets
 
-## CFP-FP
+## CFP-FP (500 ids/7K images/7K pairs)[11]
 
-## AgeDB-30
+## AgeDB-30 (570 ids/12,240 images/6K pairs)[12,6]
 
-## LFW
+## LFW (5749 ids/13233 images/6K pairs)[13]
 
-## CALFW
+## CALFW (5749 ids/13233 images/6K pairs)[14]
 
-## CPLFW
+## CPLFW (5749 ids/13233 images/6K pairs)[15]
 
 # Face Recognition Image Test Datasets
 
 ## MegaFace
 
-## IJB
+## IJB (IJB-B, IJB-C)
 
 ## TrillionPairs
 
@@ -82,3 +86,19 @@
 [7] Jiankang Deng, Jia Guo, Stefanos Zafeiriou. Arcface: Additive angular margin loss for deep face recognition, arXiv:1801.07698, 2018.
 
 [8] [http://trillionpairs.deepglint.com/](http://trillionpairs.deepglint.com/)
+
+[9] Wang Fei, Chen Liren, Li Cheng, Huang Shiyao, Chen Yanjie, Qian Chen, Loy, Chen Change. The Devil of Face Recognition is in the Noise, ECCV, 2018.
+
+[10] Cao Jiajiong, Li Yingming, Zhang Zhongfei, Celeb-500K: A Large Training Dataset for Face Recognition, ICIP, 2018.
+
+[11] Sengupta Soumyadip, Chen Jun-Cheng, Castillo Carlos, Patel Vishal M, Chellappa Rama, Jacobs David W,
+  Frontal to profile face verification in the wild, WACV, 2016.
+
+[12] Moschoglou, Stylianos and Papaioannou, Athanasios and Sagonas, Christos and Deng, Jiankang and Kotsia, Irene and Zafeiriou, Stefanos, Agedb: the first manually collected, in-the-wild age database, CVPRW, 2017.
+
+[13] Gary B. Huang, Manu Ramesh, Tamara Berg, and Erik Learned-Miller.
+Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments, 2007.
+
+[14] Zheng Tianyue, Deng Weihong, Hu Jiani, Cross-age lfw: A database for studying cross-age face recognition in unconstrained environments, arXiv:1708.08197, 2017.
+
+[15] Zheng, Tianyue, and Weihong Deng. Cross-Pose LFW: A Database for Studying Cross-Pose Face Recognition in Unconstrained Environments, 2018.
