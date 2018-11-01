@@ -44,17 +44,19 @@
 
 ## Celeb500k (500K ids/50M images) [10]
 
+## MegaFace (672K ids/4.7M images) [11]
+
 # Face Recognition Validation Datasets
 
-## CFP-FP (500 ids/7K images/7K pairs)[11]
+## CFP-FP (500 ids/7K images/7K pairs)[12]
 
-## AgeDB-30 (570 ids/12,240 images/6K pairs)[12,6]
+## AgeDB-30 (570 ids/12,240 images/6K pairs)[13,6]
 
-## LFW (5749 ids/13233 images/6K pairs)[13]
+## LFW (5749 ids/13233 images/6K pairs)[14]
 
-## CALFW (5749 ids/13233 images/6K pairs)[14]
+## CALFW (5749 ids/13233 images/6K pairs)[15]
 
-## CPLFW (5749 ids/13233 images/6K pairs)[15]
+## CPLFW (5749 ids/13233 images/6K pairs)[16]
 
 # Face Recognition Image Test Datasets
 
@@ -91,14 +93,16 @@
 
 [10] Cao Jiajiong, Li Yingming, Zhang Zhongfei, Celeb-500K: A Large Training Dataset for Face Recognition, ICIP, 2018.
 
-[11] Sengupta Soumyadip, Chen Jun-Cheng, Castillo Carlos, Patel Vishal M, Chellappa Rama, Jacobs David W,
+[11] Nech Aaron, Kemelmacher-Shlizerman Ira, Level Playing Field For Million Scale Face Recognition, CVPR, 2017.
+ 
+[12] Sengupta Soumyadip, Chen Jun-Cheng, Castillo Carlos, Patel Vishal M, Chellappa Rama, Jacobs David W,
   Frontal to profile face verification in the wild, WACV, 2016.
 
-[12] Moschoglou, Stylianos and Papaioannou, Athanasios and Sagonas, Christos and Deng, Jiankang and Kotsia, Irene and Zafeiriou, Stefanos, Agedb: the first manually collected, in-the-wild age database, CVPRW, 2017.
+[13] Moschoglou, Stylianos and Papaioannou, Athanasios and Sagonas, Christos and Deng, Jiankang and Kotsia, Irene and Zafeiriou, Stefanos, Agedb: the first manually collected, in-the-wild age database, CVPRW, 2017.
 
-[13] Gary B. Huang, Manu Ramesh, Tamara Berg, and Erik Learned-Miller.
+[14] Gary B. Huang, Manu Ramesh, Tamara Berg, and Erik Learned-Miller.
 Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstrained Environments, 2007.
 
-[14] Zheng Tianyue, Deng Weihong, Hu Jiani, Cross-age lfw: A database for studying cross-age face recognition in unconstrained environments, arXiv:1708.08197, 2017.
+[15] Zheng Tianyue, Deng Weihong, Hu Jiani, Cross-age lfw: A database for studying cross-age face recognition in unconstrained environments, arXiv:1708.08197, 2017.
 
-[15] Zheng, Tianyue, and Weihong Deng. Cross-Pose LFW: A Database for Studying Cross-Pose Face Recognition in Unconstrained Environments, 2018.
+[16] Zheng, Tianyue, and Weihong Deng. Cross-Pose LFW: A Database for Studying Cross-Pose Face Recognition in Unconstrained Environments, 2018.
