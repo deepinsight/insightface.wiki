@@ -1,40 +1,40 @@
 # Face Recognition Training Datasets
 
-## CASIA-Webface (10,575/494,414) [1]
+## CASIA-Webface (10K ids/0.5M images) [1]
 
 [baidu](https://pan.baidu.com/s/1AfHdPsxJZBD8kBJeIhmq1w)
 
 [dropbox](https://www.dropbox.com/s/lfluom5ybqqln02/faces_CASIA_112x112.zip?dl=0)
 
-## CelebA (10,177/202,599) [2]
+## CelebA (10K ids/0.2M images) [2]
 
-## UMDFace (8,277/367,888) [3]
+## UMDFace (8K ids/0.37M images) [3]
 
-## VGG2 (9,131/3.31M) [4]
+## VGG2 (9K ids/3.31M images) [4]
 
 [baidu](https://pan.baidu.com/s/1c3KeLzy)
 
 [dropbox](https://www.dropbox.com/s/m9pm1it7vsw3gj0/faces_vgg2_112x112.zip?dl=0)
 
-## MS1M-IBUG (85K/3.8M) [5,6]
+## MS1M-IBUG (85K ids/3.8M images) [5,6]
 
 [baidu](https://pan.baidu.com/s/1nxmSCch)
 
 [dropbox](https://www.dropbox.com/s/4de5ogqj4vargsw/faces_ms1m-refine-v1_112x112.zip?dl=0)
 
-## MS1M-ArcFace (85K/5.8M) [5,7] (Recommend)
+## MS1M-ArcFace (85K ids/5.8M images) [5,7] (Recommend)
 
 [baidu](https://pan.baidu.com/s/1S6LJZGdqcZRle1vlcMzHOQ)
 
 [dropbox](https://www.dropbox.com/s/wpx6tqjf0y5mf6r/faces_ms1m-refine-v2_112x112.zip?dl=0)
 
-## Asian-Celeb (93,979 ids/2,830,146 images)[8] (Recommend)
+## Asian-Celeb (94K ids/2.8M images)[8] (Recommend)
 
 [baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
 
 [dropbox](https://www.dropbox.com/s/5cd1ppfqprjluaq/faces_glintasia.zip?dl=0)
 
-## DeepGlint (86,876 ids/3,923,399 images from MS1M + Asian-Celeb) [8] (Recommend)
+## DeepGlint (181K ids/6.75M images) [8] (Recommend)
 
 [baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
 
