@@ -1,78 +1,79 @@
-# Face Recognition Training Datasets
+# Web Face Recognition Training Datasets
 
-## CASIA-Webface (10K ids/0.5M images) [1]
+### CASIA-Webface (10K ids/0.5M images) [1]
 
 [baidu](https://pan.baidu.com/s/1AfHdPsxJZBD8kBJeIhmq1w)
 
 [dropbox](https://www.dropbox.com/s/lfluom5ybqqln02/faces_CASIA_112x112.zip?dl=0)
 
-## CelebA (10K ids/0.2M images) [2]
+### CelebA (10K ids/0.2M images) [2]
 
-## UMDFace (8K ids/0.37M images) [3]
+### UMDFace (8K ids/0.37M images) [3]
 
-## VGG2 (9K ids/3.31M images) [4]
+### VGG2 (9K ids/3.31M images) [4]
 
 [baidu](https://pan.baidu.com/s/1c3KeLzy)
 
 [dropbox](https://www.dropbox.com/s/m9pm1it7vsw3gj0/faces_vgg2_112x112.zip?dl=0)
 
-## MS1M-IBUG (85K ids/3.8M images) [5,6]
+### MS1M-IBUG (85K ids/3.8M images) [5,6]
 
 [baidu](https://pan.baidu.com/s/1nxmSCch)
 
 [dropbox](https://www.dropbox.com/s/4de5ogqj4vargsw/faces_ms1m-refine-v1_112x112.zip?dl=0)
 
-## MS1M-ArcFace (85K ids/5.8M images) [5,7] (Recommend)
+### MS1M-ArcFace (85K ids/5.8M images) [5,7] (Recommend)
 
 [baidu](https://pan.baidu.com/s/1S6LJZGdqcZRle1vlcMzHOQ)
 
 [dropbox](https://www.dropbox.com/s/wpx6tqjf0y5mf6r/faces_ms1m-refine-v2_112x112.zip?dl=0)
 
-## Asian-Celeb (94K ids/2.8M images)[8] (Recommend)
+### Asian-Celeb (94K ids/2.8M images)[8] (Recommend)
 
 [baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
 
 [dropbox](https://www.dropbox.com/s/5cd1ppfqprjluaq/faces_glintasia.zip?dl=0)
 
-## DeepGlint (181K ids/6.75M images) [8] (Recommend)
+### DeepGlint (181K ids/6.75M images) [8] (Recommend)
 
 [baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
 
 [dropbox](https://www.dropbox.com/s/4x39o2x40rewl5l/faces_glint.zip?dl=0)
 
-## IMDB-Face (59K ids/1.7M images) [9]
+### IMDB-Face (59K ids/1.7M images) [9]
 
-## Celeb500k (500K ids/50M images) [10]
+### Celeb500k (500K ids/50M images) [10]
 
-## MegaFace (672K ids/4.7M images) [11]
+### MegaFace (672K ids/4.7M images) [11]
 
 # Face Recognition Validation Datasets
 
-## CFP-FP (500 ids/7K images/7K pairs)[12]
+### CFP-FP (500 ids/7K images/7K pairs)[12]
 
-## AgeDB-30 (570 ids/12,240 images/6K pairs)[13,6]
+### AgeDB-30 (570 ids/12,240 images/6K pairs)[13,6]
 
-## LFW (5749 ids/13233 images/6K pairs)[14]
+### LFW (5749 ids/13233 images/6K pairs)[14]
 
-## CALFW (5749 ids/13233 images/6K pairs)[15]
+### CALFW (5749 ids/13233 images/6K pairs)[15]
 
-## CPLFW (5749 ids/13233 images/6K pairs)[16]
+### CPLFW (5749 ids/13233 images/6K pairs)[16]
 
 # Face Recognition Image Test Datasets
 
-## MegaFace
+### MegaFace
 
-## IJB (IJB-B, IJB-C)
+### IJB (IJB-B, IJB-C)
 
-## TrillionPairs
+### TrillionPairs
 
 # Face Recognition Video Test Datasets
 
-## YTF
+### YTF
 
-## IQIYI
+### IQIYI
 
-## Reference
+# Reference
+
 [1] Dong Yi, Zhen Lei, Shengcai Liao, Stan Z. Li. Learning Face Representation from Scratch. arXiv:1411.7923, 2014.
 
 [2] Ziwei Liu, Ping Luo, Xiaogang Wang, Xiaoou Tang. Deep Learning Face Attributes in the Wild, ICCV, 2015.
