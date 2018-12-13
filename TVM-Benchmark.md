@@ -7,5 +7,5 @@
 | Firefly Rk 3399@Mali GPU[fp16] | 45.20ms           | [x]                         |
 | Raspberry Pi 3b@A53 * 1          | 308.24ms          | 163.41ms                    |
 
-###### Tips: Now, MXNet PReLu layer will cause compile error when using TVM on arm devices. 
+###### Tips: Now, MXNet PReLu layer will cause compiling error when using TVM on arm cpu. 
 
