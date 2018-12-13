@@ -1,4 +1,3 @@
-### InsightFace Model Zoo Benchmark Test
 
 |                                | MobileFacenet@TVM | MobileFacenet@NCNN          |
 | ------------------------------ | ----------------- | --------------------------- |
