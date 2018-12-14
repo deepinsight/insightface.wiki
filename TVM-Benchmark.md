@@ -8,5 +8,5 @@ Below we tested Mobilefacenet(dim128) on different platforms.
 | Firefly Rk 3399@Mali GPU[fp16] | 45.20ms  | [x]                         | [x]    |
 | Raspberry Pi 3b@A53 * 1        | 308.24ms | 163.41ms                    | [x]    |
 
-###### Tips: Now, MXNet PReLu layer will cause compiling error when using TVM on arm cpu. 
+###### Tips: Now, MXNet PReLu layer will cause compiling error when using TVM on ARM cpu. 
 
