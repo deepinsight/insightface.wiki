@@ -1,4 +1,4 @@
-Below we tested Mobilefacenet(dim128) on different platforms.
+Below we tested **Mobilefacenet(dim128)** on different platforms.
 
 |                                | @TVM     | @NCNN                       | @MXNet |
 | ------------------------------ | -------- | --------------------------- | ------ |
@@ -10,3 +10,11 @@ Below we tested Mobilefacenet(dim128) on different platforms.
 
 ###### Tips: Now, MXNet PReLu layer will cause compiling error when using TVM on ARM cpu. 
 
+
+Below we tested **LResNet100E(dim512)** on different platforms.
+
+|                                 | @TVM | @MXNet(pip install) | OpenCV-DNN |
+| ------------------------------- | ---- | ------------------- | ---------- |
+| E5-2650 v4 2.20GHz @ 24 Threads | 45ms | 600ms               | TODO       |
+| -                               | -    | -                   | -          |
+| -                               | -    | -                   | -          |
