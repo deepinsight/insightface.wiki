@@ -1,6 +1,6 @@
 ### InsightFace CPP Deploy Tutorial
 
-InsightFace is a  CNN based face recognition project with a seris of training pipeline. Beyond that,we also reproduce some modern face-related paper serve the face recognition-real well.
+InsightFace is a  CNN based face recognition project with a seris of training pipeline. Beyond that,we also reproduce some modern face-related paper serve the face recognition well.
 
 This tutorial will introduce how to deploy a insightface model in production mode with TVM Stack.
 
