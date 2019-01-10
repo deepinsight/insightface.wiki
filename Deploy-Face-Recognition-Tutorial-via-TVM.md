@@ -176,7 +176,7 @@ cv::Mat v2 = deploy.forward(B);
 cv::Mat v1 = deploy.forward(A);
 ```
 
-measure  the cosine of a face fair.
+Measure the cosine of a face fair.
 
 ```cpp
 inline float CosineDistance(const cv::Mat &v1,const cv::Mat &v2){
