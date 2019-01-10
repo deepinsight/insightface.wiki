@@ -180,7 +180,6 @@ Measure the cosine of a face fair.
 
 ```cpp
 inline float CosineDistance(const cv::Mat &v1,const cv::Mat &v2){
-
     return static_cast<float>(v1.dot(v2));
 }
 ```
