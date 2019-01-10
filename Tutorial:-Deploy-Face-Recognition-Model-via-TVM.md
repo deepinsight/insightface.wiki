@@ -54,7 +54,7 @@ with open("./deploy_param.params", "wb") as fo:
    fo.write(nnvm.compiler.save_param_dict(params))
 ```
 
-The code will generate a compiled deploy_lib.tar with optimized .json and .param file。
+The code will generate a compiled deploy_lib.so with optimized .json and .param file。
 
 #### Inferencing Test base on TVM Runtime.
 
