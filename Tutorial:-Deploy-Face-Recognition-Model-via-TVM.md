@@ -95,6 +95,13 @@ for i in range(100):
 The tvm runtime just need include tvm_runtime_pack.cc and combine with the export shared library.I implement a cpp demo to show how to use tvm_runtime
 
 ```cpp
+
+#include <stdio.h>
+#include <opencv2/opencv.hpp>
+#include <tvm/runtime/module.h>
+#include <tvm/runtime/registry.h>
+#include <tvm/runtime/packed_func.h>
+
 class FR_MFN_Deploy{
     
     private:
