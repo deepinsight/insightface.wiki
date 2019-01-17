@@ -173,7 +173,7 @@ class FR_MFN_Deploy{
 
 ```
 
-To test with  an aligned  face fair.
+To test with  an aligned  face pair.
 
 ```cpp
 cv::Mat A = cv::imread("/Users/yujinke/Desktop/align_id/aligned/20171231115821836_face.jpg");
@@ -183,7 +183,7 @@ cv::Mat v2 = deploy.forward(B);
 cv::Mat v1 = deploy.forward(A);
 ```
 
-Measure the cosine of a face fair.
+Measure the cosine of a face pair.
 
 ```cpp
 inline float CosineDistance(const cv::Mat &v1,const cv::Mat &v2){
