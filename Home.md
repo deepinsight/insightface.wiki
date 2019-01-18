@@ -6,6 +6,12 @@ Welcome to the insightface wiki!
 
 [TVM-Benchmark](https://github.com/deepinsight/insightface/wiki/TVM-Benchmark)
 
+[Deploy Face Recognition Model via TVM](https://github.com/deepinsight/insightface/wiki/Tutorial:-Deploy-Face-Recognition-Model-via-TVM)
+
+=============
+
 [INSTALL-MXNet-ON-Centos7](https://github.com/deepinsight/insightface/wiki/INSTALL)
 
-[Deploy Face Recognition Model via TVM](https://github.com/deepinsight/insightface/wiki/Tutorial:-Deploy-Face-Recognition-Model-via-TVM)
+[INSTALL-Cuda9-ON-Centos7](https://github.com/deepinsight/insightface/wiki/INSTALL-Cuda9-ON-Centos7)
+
+
