@@ -1,8 +1,8 @@
 ### InsightFace CPP Deploy Tutorial
 
-InsightFace is a  CNN based face recognition project with a seris of training pipeline. Beyond that,we also reproduce some modern face-related paper serve the face recognition well.
+InsightFace is a  CNN based face recognition project with a series of training pipeline. Beyond that, we also reproduce some modern face-related paper serve the face recognition well.
 
-This tutorial will introduce how to deploy a insightface model in production mode with TVM Stack.
+This tutorial will introduce how to deploy a Insightface model in production mode with TVM Stack.
 
 #### TVM Stack Introduction
 
@@ -11,18 +11,16 @@ TVM is an open deep learning compiler stack for CPUs, GPUs, and specialized acce
 #### Installation
 
 TVM Installation only need to the TVM source code and LLVM + clang compiler.
-
-you can fellow the [offical installation tutorial](https://docs.tvm.ai/install/from_source.html#build-the-shared-library).
+you can fellow the [official installation tutorial](https://docs.tvm.ai/install/from_source.html#build-the-shared-library).
 
 ###### Tips
 
-The newest LLVM 7.0 maybe will cause the compile errors. we recommend use LLVM 6.0.1 as a stable verision. 
+The newest LLVM 7.0 maybe will cause the compile errors. we recommend use LLVM 6.0.1 as a stable version. 
 
 #### Compiling Face Recognition Model
 
-TVM use a seris of pipeline to optimize the compute gragh.It can make 
-
-we use the general wide-use [MobileFaceNet](https://pan.baidu.com/s/1If28BkHde4fiuweJrbicVA)(From [Model Zoo](https://github.com/deepinsight/insightface/wiki/Model-Zoo)) as an example. we can use this python code to compile the model. 
+TVM use a series of pipeline to optimize the computation graph to make it extremely fast.
+We use the general wide-use [MobileFaceNet](https://pan.baidu.com/s/1If28BkHde4fiuweJrbicVA)(From [Model Zoo](https://github.com/deepinsight/insightface/wiki/Model-Zoo)) as an example. we can use this python code to compile the model. 
 
 ```python
 import numpy as np
