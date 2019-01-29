@@ -1,4 +1,4 @@
-Below we tested **Mobilefacenet(dim128)** on different platforms.
+Below we tested **MobileFaceNet(dim128)** on different platforms.
 
 |                                | @TVM     | @NCNN                       | @MXNet |
 | ------------------------------ | -------- | --------------------------- | ------ |
