@@ -16,7 +16,7 @@ you can follow the [official installation tutorial](https://docs.tvm.ai/install/
 ###### Tips
 
 + The newest LLVM 7.0 maybe will cause the compile errors. we recommend using LLVM 6.0.1 as a stable version. 
-+ if a model has plenty of the parameters which close to 0, it will cause a performance drag.
++ if a model has plenty of the parameters which close to 0, it may will cause a performance drag.
 
 #### Compiling Face Recognition Model
 
