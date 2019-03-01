@@ -2,7 +2,7 @@
 
 InsightFace is a  CNN based face recognition project with a series of training pipeline. Beyond that, we also reproduce some modern face-related paper serve the face recognition well.
 
-This tutorial will introduce how to deploy a Insightface model in production mode with TVM Stack.
+This tutorial will introduce how to deploy an Insightface model in production mode with TVM Stack.
 
 #### TVM Stack Introduction
 
@@ -10,12 +10,13 @@ TVM is an open deep learning compiler stack for CPUs, GPUs, and specialized acce
 
 #### Installation
 
-TVM Installation only need to the TVM source code and LLVM + clang compiler.
-you can fellow the [official installation tutorial](https://docs.tvm.ai/install/from_source.html#build-the-shared-library).
+TVM Installation only needs to the TVM source code and LLVM + clang compiler.
+you can follow the [official installation tutorial](https://docs.tvm.ai/install/from_source.html#build-the-shared-library).
 
 ###### Tips
 
-The newest LLVM 7.0 maybe will cause the compile errors. we recommend use LLVM 6.0.1 as a stable version. 
++ The newest LLVM 7.0 maybe will cause the compile errors. we recommend using LLVM 6.0.1 as a stable version. 
++ if a model has plenty of the parameters which close to 0, it will cause a performance drag.
 
 #### Compiling Face Recognition Model
 
@@ -56,9 +57,9 @@ The code will generate a compiled deploy_lib.so with optimized .json and .param 
 
 #### Inferencing Test base on TVM Runtime.
 
-There is no need  to compile TVM with LLVM when we deploy a compiled model.
+There is no need to compile TVM with LLVM when we deploy a compiled model.
 
-we just need to compile TVM runtime with Python on target platform. 
+we just need to compile TVM runtime with Python on the target platform. 
 
 ```python
 import numpy as np
@@ -171,7 +172,7 @@ class FR_MFN_Deploy{
 
 ```
 
-To test with  an aligned  face pair.
+To test with an aligned face pair.
 
 ```cpp
 cv::Mat A = cv::imread("/Users/yujinke/Desktop/align_id/aligned/20171231115821836_face.jpg");
