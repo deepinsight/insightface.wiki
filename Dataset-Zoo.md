@@ -32,6 +32,10 @@
 
 [dropbox](https://www.dropbox.com/s/wpx6tqjf0y5mf6r/faces_ms1m-refine-v2_112x112.zip?dl=0)
 
+### MS1M-RetinaFace
+
+[baidu](https://pan.baidu.com/s/1RBnaW88PC6cKqtYwgfVX8Q) (code:8eb3)
+
 ### Asian-Celeb (94K ids/2.8M images)[8] (Recommend)
 
 [baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
