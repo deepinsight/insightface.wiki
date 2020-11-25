@@ -42,6 +42,11 @@
 
 [dropbox](https://www.dropbox.com/s/5cd1ppfqprjluaq/faces_glintasia.zip?dl=0)
 
+### Glint360K (360K ids/17M images)[17] (Recommend)
+
+[baidu](https://pan.baidu.com/s/1GsYqTTt7_Dn8BfxxsLFN0w) (code:o3az)    
+magnet uri: `magnet:?xt=urn:btih:E5F46EE502B9E76DA8CC3A0E4F7C17E4000C7B1E&dn=glint360k`
+
 ### DeepGlint (181K ids/6.75M images) [8] (Recommend)
 
 [baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
@@ -117,3 +122,5 @@ Labeled Faces in the Wild: A Database for Studying Face Recognition in Unconstra
 [15] Zheng Tianyue, Deng Weihong, Hu Jiani, Cross-age lfw: A database for studying cross-age face recognition in unconstrained environments, arXiv:1708.08197, 2017.
 
 [16] Zheng, Tianyue, and Weihong Deng. Cross-Pose LFW: A Database for Studying Cross-Pose Face Recognition in Unconstrained Environments, 2018.
+
+[17] An, Xiang and Zhu, Xuhan and Xiao, Yang and Wu, Lan and Zhang, Ming and Gao, Yuan and Qin, Bin and Zhang, Debing and Fu Ying. Partial FC: Training 10 Million Identities on a Single Machine, arxiv:2010.05222, 2020.
