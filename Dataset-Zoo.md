@@ -4,7 +4,7 @@
 
 [baidu](https://pan.baidu.com/s/1AfHdPsxJZBD8kBJeIhmq1w)
 
-[dropbox](https://www.dropbox.com/s/lfluom5ybqqln02/faces_CASIA_112x112.zip?dl=0)
+[onedrive](https://1drv.ms/u/s!AswpsDO2toNKrjl-RrvKZsoc_zjd?e=WNhlBr)
 
 ### CelebA (10K ids/0.2M images) [2]
 
@@ -30,11 +30,13 @@
 
 [baidu](https://pan.baidu.com/s/1S6LJZGdqcZRle1vlcMzHOQ)
 
-[dropbox](https://www.dropbox.com/s/wpx6tqjf0y5mf6r/faces_ms1m-refine-v2_112x112.zip?dl=0)
+[onedrive](https://1drv.ms/u/s!AswpsDO2toNKrjKdJ8OyjF6340vC?e=1HCIEH)
 
 ### MS1M-RetinaFace
 
 [baidu](https://pan.baidu.com/s/1RBnaW88PC6cKqtYwgfVX8Q) (code:8eb3)
+
+[onedrive](https://1drv.ms/u/s!AswpsDO2toNKrjhJhMRoxr-HlECx?e=VSXTmv)
 
 ### Asian-Celeb (94K ids/2.8M images)[8] (Recommend)
 
