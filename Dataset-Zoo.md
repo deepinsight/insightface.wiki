@@ -61,6 +61,8 @@ magnet uri: `magnet:?xt=urn:btih:E5F46EE502B9E76DA8CC3A0E4F7C17E4000C7B1E&dn=gli
 
 ### MegaFace (672K ids/4.7M images) [11]
 
+[baidu](https://pan.baidu.com/s/1uy366DjUiGc3AvhuamRLyw) (code:5f8m)
+
 # Face Recognition Validation Datasets
 
 ### CFP-FP (500 ids/7K images/7K pairs)[12]
