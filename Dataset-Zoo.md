@@ -2,9 +2,9 @@
 
 ### CASIA-Webface (10K ids/0.5M images) [1]
 
-[baidu](https://pan.baidu.com/s/1AfHdPsxJZBD8kBJeIhmq1w)
+[Baidu](https://pan.baidu.com/s/1AfHdPsxJZBD8kBJeIhmq1w)
 
-[onedrive](https://1drv.ms/u/s!AswpsDO2toNKrjl-RrvKZsoc_zjd?e=WNhlBr)
+[GDrive](https://drive.google.com/file/d/1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l/view?usp=sharing)
 
 ### CelebA (10K ids/0.2M images) [2]
 
@@ -12,37 +12,33 @@
 
 [baidu](https://pan.baidu.com/s/1aGutJwNWpV-lA0f_7eNsGQ)
 
-[dropbox](https://www.dropbox.com/s/fv0y30mawsejweu/faces_umd.zip?dl=0)
+[GDrive](https://drive.google.com/file/d/1azhEHoJjVmifuzBVKJwl-sDbLZ-Wzp4O/view?usp=sharing)
 
 ### VGG2 (9K ids/3.31M images) [4]
 
 [baidu](https://pan.baidu.com/s/1c3KeLzy)
 
-[dropbox](https://www.dropbox.com/s/m9pm1it7vsw3gj0/faces_vgg2_112x112.zip?dl=0)
+[GDrive](https://drive.google.com/file/d/1dyVQ7X3d28eAcjV3s3o0MT-HyODp_v3R/view?usp=sharing)
 
 ### MS1M-IBUG (85K ids/3.8M images) [5,6]
 
 [baidu](https://pan.baidu.com/s/1nxmSCch)
 
-[dropbox](https://www.dropbox.com/s/4de5ogqj4vargsw/faces_ms1m-refine-v1_112x112.zip?dl=0)
-
-### MS1M-ArcFace (85K ids/5.8M images) [5,7] (Recommend)
+### MS1M-ArcFace (85K ids/5.8M images) [5,7] 
 
 [baidu](https://pan.baidu.com/s/1S6LJZGdqcZRle1vlcMzHOQ)
 
-[onedrive](https://1drv.ms/u/s!AswpsDO2toNKrjKdJ8OyjF6340vC?e=1HCIEH)
+[GDrive](https://drive.google.com/file/d/1SXS4-Am3bsKSK615qbYdbA_FMVh3sAvR/view?usp=sharing)
 
 ### MS1M-RetinaFace
 
 [baidu](https://pan.baidu.com/s/1RBnaW88PC6cKqtYwgfVX8Q) (code:8eb3)
 
-[onedrive](https://1drv.ms/u/s!AswpsDO2toNKrjhJhMRoxr-HlECx?e=VSXTmv)
+[GDrive](https://drive.google.com/file/d/1JgmzL9OLTqDAZE86pBgETtSQL4USKTFy/view?usp=sharing)
 
 ### Asian-Celeb (94K ids/2.8M images)[8] (Recommend)
 
 [baidu](https://pan.baidu.com/s/12wSgofDy1flFf6lOyAxJRg)
-
-[dropbox](https://www.dropbox.com/s/5cd1ppfqprjluaq/faces_glintasia.zip?dl=0)
 
 ### Glint360K (360K ids/17M images)[17] (Recommend)
 
@@ -53,7 +49,6 @@ magnet uri: `magnet:?xt=urn:btih:E5F46EE502B9E76DA8CC3A0E4F7C17E4000C7B1E&dn=gli
 
 [baidu](https://pan.baidu.com/s/1yApUbklBgRgOyOV4o3J8Eg)
 
-[dropbox](https://www.dropbox.com/s/4x39o2x40rewl5l/faces_glint.zip?dl=0)
 
 ### IMDB-Face (59K ids/1.7M images) [9]
 
@@ -62,6 +57,8 @@ magnet uri: `magnet:?xt=urn:btih:E5F46EE502B9E76DA8CC3A0E4F7C17E4000C7B1E&dn=gli
 ### MegaFace (672K ids/4.7M images) [11]
 
 [baidu](https://pan.baidu.com/s/1uy366DjUiGc3AvhuamRLyw) (code:5f8m)
+
+[GDrive](https://drive.google.com/file/d/1O4FxijSXoEIe6fLfOocqF4VFMh5B4d89/view?usp=sharing)
 
 # Face Recognition Validation Datasets
 
