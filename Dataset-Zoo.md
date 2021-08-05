@@ -16,4 +16,4 @@
 
 ### Face Attribute Datasets
 
-[https://github.com/deepinsight/insightface/tree/master/attribute/_\datasets\_](https://github.com/deepinsight/insightface/tree/master/attribute/_datasets_)
+[https://github.com/deepinsight/insightface/tree/master/attribute/\_datasets\_](https://github.com/deepinsight/insightface/tree/master/attribute/_datasets_)
